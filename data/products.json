@@ -1,0 +1,187 @@
+{
+  "meta": {
+    "version": "1.0.0",
+    "updated": "2026-12-22",
+    "currency": "SDG",
+    "demo": true,
+    "note": "بيانات تجريبية للعرض فقط — استبدلها بقائمة العميل الحقيقية."
+  },
+  "categories": [
+    {
+      "id": "cards",
+      "slug": "cards",
+      "name": "بطاقات رقمية",
+      "short": "أكواد بلايستيشن وجوجل بلاي وآيتونز",
+      "description": "بطاقات هدايا رقمية أصلية تُسلَّم ككود عبر واتساب، تُستخدم لشحن محفظة الحساب وشراء الألعاب والإضافات.",
+      "icon": "card"
+    },
+    {
+      "id": "topup",
+      "slug": "topup",
+      "name": "شحن الألعاب",
+      "short": "شحن مباشر بالـ ID داخل اللعبة",
+      "description": "شحن مباشر لحسابك داخل اللعبة بالمعرّف (ID) — بدون كود وبدون تسجيل دخول. أدخل معرّف اللاعب وتأكد منه قبل الطلب.",
+      "icon": "bolt"
+    },
+    {
+      "id": "subscriptions",
+      "slug": "subscriptions",
+      "name": "اشتراكات",
+      "short": "بلايستيشن بلس واشتراكات أخرى",
+      "description": "اشتراكات شهرية وسنوية لحساباتك، تُفعَّل على البريد المسجّل في الحساب.",
+      "icon": "crown"
+    }
+  ],
+  "products": [
+    {
+      "id": "psn-card",
+      "slug": "psn-gift-card",
+      "name": "بطاقة PlayStation Store",
+      "category": "cards",
+      "short": "شحن محفظة PSN بكود رقمي فوري.",
+      "description": "بطاقة رقمية لشحن محفظة PlayStation Store، تُستخدم لشراء الألعاب والإضافات والاشتراكات على PS4 وPS5. الكود يُسلَّم عبر واتساب بعد تأكيد الدفع.",
+      "image": "assets/img/psn.svg",
+      "badge": "الأكثر مبيعًا",
+      "bestseller": true,
+      "note": "البطاقات لمنطقة الولايات المتحدة (US) — تأكد أن حسابك أمريكي قبل الشراء.",
+      "delivery": "كود فوري عبر واتساب",
+      "tags": ["playstation", "psn", "ps4", "ps5", "بلايستيشن", "بلاي ستيشن", "بطاقة", "ستور"],
+      "fields": [],
+      "variants": [
+        { "id": "10", "name": "بطاقة 10$", "price": 24000, "oldPrice": 26000 },
+        { "id": "20", "name": "بطاقة 20$", "price": 46500 },
+        { "id": "50", "name": "بطاقة 50$", "price": 112000 },
+        { "id": "100", "name": "بطاقة 100$", "price": 218000 }
+      ]
+    },
+    {
+      "id": "pubg-uc",
+      "slug": "pubg-mobile-uc",
+      "name": "شحن PUBG Mobile UC",
+      "category": "topup",
+      "short": "شحن UC مباشر بمعرّف اللاعب.",
+      "description": "شحن مباشر لعملات UC في حساب PUBG Mobile بالمعرّف (Character ID). لا تحتاج إلى كود ولا إلى كلمة مرور — أدخل المعرّف فقط وتأكد منه قبل الإرسال.",
+      "image": "assets/img/pubg.svg",
+      "badge": "الأكثر مبيعًا",
+      "bestseller": true,
+      "note": "أدخل معرّف اللاعب (ID) بدقة. الشحن على المعرّف الخاطئ لا يمكن استرجاعه.",
+      "delivery": "يصل خلال دقائق",
+      "tags": ["pubg", "ببجي", "uc", "يوسي", "شحن", "باتل جراوند", "موبايل"],
+      "fields": [
+        {
+          "key": "playerId",
+          "label": "معرّف اللاعب",
+          "hint": "معرّف اللاعب (Character ID) تجده في صفحة الملف الشخصي داخل اللعبة، أسفل اسمك.",
+          "placeholder": "مثال: 5123456789",
+          "inputMode": "numeric",
+          "required": true
+        }
+      ],
+      "variants": [
+        { "id": "60", "name": "60 UC", "price": 3200 },
+        { "id": "325", "name": "325 UC", "price": 13000 },
+        { "id": "660", "name": "660 UC", "price": 25000, "oldPrice": 28000 },
+        { "id": "1800", "name": "1800 UC", "price": 66000 }
+      ]
+    },
+    {
+      "id": "freefire-diamonds",
+      "slug": "free-fire-diamonds",
+      "name": "شحن Free Fire جواهر",
+      "category": "topup",
+      "short": "جواهر فري فاير بمعرّف اللاعب.",
+      "description": "شحن مباشر لجواهر Free Fire بالمعرّف (Player ID). الشحن يصل إلى الحساب داخل اللعبة خلال دقائق من تأكيد الطلب.",
+      "image": "assets/img/freefire.svg",
+      "badge": "الأكثر مبيعًا",
+      "bestseller": true,
+      "note": "تأكد من صحة المعرّف واسم اللاعب قبل تأكيد الطلب.",
+      "delivery": "يصل خلال دقائق",
+      "tags": ["free fire", "فري فاير", "جواهر", "الماس", "diamonds", "شحن", "فري"],
+      "fields": [
+        {
+          "key": "playerId",
+          "label": "معرّف اللاعب",
+          "hint": "معرّف اللاعب (Player ID) موجود في صفحة الملف الشخصي داخل اللعبة، بجانب اسمك.",
+          "placeholder": "مثال: 1234567890",
+          "inputMode": "numeric",
+          "required": true
+        }
+      ],
+      "variants": [
+        { "id": "110", "name": "110 جوهرة", "price": 4200 },
+        { "id": "341", "name": "341 جوهرة", "price": 12000 },
+        { "id": "720", "name": "720 جوهرة", "price": 24500 },
+        { "id": "1080", "name": "1080 جوهرة", "price": 36000 }
+      ]
+    },
+    {
+      "id": "googleplay-card",
+      "slug": "google-play-gift-card",
+      "name": "بطاقة Google Play",
+      "category": "cards",
+      "short": "بطاقة جوجل بلاي بكود رقمي.",
+      "description": "بطاقة هدايا Google Play لشراء التطبيقات والألعاب والاشتراكات داخل متجر جوجل بلاي. الكود يُسلَّم عبر واتساب بعد تأكيد الدفع.",
+      "image": "assets/img/googleplay.svg",
+      "badge": "",
+      "bestseller": false,
+      "note": "البطاقات لمنطقة الولايات المتحدة (US).",
+      "delivery": "كود فوري عبر واتساب",
+      "tags": ["google play", "جوجل بلاي", "جوجل", "بطاقة", "اندرويد", "android"],
+      "fields": [],
+      "variants": [
+        { "id": "10", "name": "بطاقة 10$", "price": 23500 },
+        { "id": "25", "name": "بطاقة 25$", "price": 57000 },
+        { "id": "50", "name": "بطاقة 50$", "price": 110000, "stock": false }
+      ]
+    },
+    {
+      "id": "itunes-card",
+      "slug": "itunes-gift-card",
+      "name": "بطاقة iTunes",
+      "category": "cards",
+      "short": "رصيد App Store وiTunes.",
+      "description": "بطاقة رقمية لشحن رصيد Apple ID، تُستخدم في App Store وiTunes وApple Music وiCloud. الكود يُسلَّم عبر واتساب بعد تأكيد الدفع.",
+      "image": "assets/img/itunes.svg",
+      "badge": "",
+      "bestseller": false,
+      "note": "البطاقات لمنطقة الولايات المتحدة (US).",
+      "delivery": "كود فوري عبر واتساب",
+      "tags": ["itunes", "ايتونز", "آيتونز", "apple", "ابل", "app store", "بطاقة"],
+      "fields": [],
+      "variants": [
+        { "id": "10", "name": "بطاقة 10$", "price": 24000 },
+        { "id": "25", "name": "بطاقة 25$", "price": 58000 },
+        { "id": "50", "name": "بطاقة 50$", "price": 114000 }
+      ]
+    },
+    {
+      "id": "psplus",
+      "slug": "playstation-plus",
+      "name": "اشتراك PlayStation Plus",
+      "category": "subscriptions",
+      "short": "Essential شهري أو سنوي.",
+      "description": "اشتراك PlayStation Plus Essential: ألعاب شهرية، لعب أونلاين، وخصومات المتجر. يُفعَّل على حسابك بعد إرسال بريد الحساب وتأكيد الدفع.",
+      "image": "assets/img/psplus.svg",
+      "badge": "الأكثر مبيعًا",
+      "bestseller": true,
+      "note": "الاشتراك لمنطقة الولايات المتحدة (US). أرسل بريد الحساب الصحيح — التفعيل على البريد الخاطئ غير قابل للاسترجاع.",
+      "delivery": "تفعيل خلال ساعة",
+      "tags": ["ps plus", "بلايستيشن بلس", "اشتراك", "plus", "playstation", "بلايستيشن"],
+      "fields": [
+        {
+          "key": "account",
+          "label": "بريد حساب PlayStation",
+          "hint": "البريد المسجّل في حسابك على PlayStation Network.",
+          "placeholder": "name@example.com",
+          "inputMode": "email",
+          "required": true
+        }
+      ],
+      "variants": [
+        { "id": "1m", "name": "شهر واحد", "price": 19000 },
+        { "id": "3m", "name": "3 أشهر", "price": 52000 },
+        { "id": "12m", "name": "12 شهرًا", "price": 178000 }
+      ]
+    }
+  ]
+}

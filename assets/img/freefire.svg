@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" width="800" height="800" role="img">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#FF5A00"/>
+      <stop offset="1" stop-color="#5A1200"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0.22" cy="0.18" r="0.75">
+      <stop offset="0" stop-color="#ffffff" stop-opacity=".28"/>
+      <stop offset="1" stop-color="#ffffff" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M40 0H0V40" fill="none" stroke="#ffffff" stroke-opacity=".06" stroke-width="1"/>
+    </pattern>
+  </defs>
+  <rect width="800" height="800" fill="url(#bg)"/>
+  <rect width="800" height="800" fill="url(#grid)"/>
+  <rect width="800" height="800" fill="url(#glow)"/>
+  <circle cx="656" cy="704" r="240" fill="#000000" opacity=".18"/>
+  <rect x="16" y="16" width="768" height="768" rx="44" fill="none" stroke="#ffffff" stroke-opacity=".16" stroke-width="2"/>
+  <path d="M400.0 208.8 L460.8 276.0 L400.0 343.2 L339.2 276.0 Z" fill="none" stroke="#ffffff" stroke-width="8.8" stroke-linejoin="round" opacity=".95"/>
+  <text x="400" y="480" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif"
+        font-size="62" font-weight="bold" letter-spacing="1" fill="#ffffff">FREE FIRE</text>
+  <text x="400" y="548" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif"
+        font-size="22" letter-spacing="6" fill="#ffffff" fill-opacity=".78">DIAMONDS</text>
+  <rect x="342" y="620" width="116" height="34" rx="17" fill="#0A0C11" fill-opacity=".45" stroke="#ffffff" stroke-opacity=".28"/>
+  <text x="400" y="643" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif"
+        font-size="13" letter-spacing="3" fill="#ffffff" fill-opacity=".9">DIGITAL</text>
+</svg>
